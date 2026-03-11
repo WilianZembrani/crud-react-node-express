@@ -1,0 +1,142 @@
+* {
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+  background: rgb(190, 201, 205);
+  gap: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+.form-title {
+  color: rgb(97, 96, 96);
+  font-size: 25px;
+  margin-left: 10px;
+}
+
+.form-container {
+  margin-top: 20px;
+  background-color: rgba(255, 255, 255, 0.543);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  width: 700px;
+}
+
+input {
+  width: 90%;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 4px;
+  border: none;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.293);
+}
+.update-btn {
+  background-color: #f4b400;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.21);
+  border-radius: 5px;
+  border: none;
+  font-size: 18px;
+  padding: 5px 20px;
+  margin: 5px;
+  width: 200px;
+  text-align: center;
+  color: white;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.update-btn:hover {
+  background-color: #f4b300;
+  transform: scale(1.02);
+}
+
+.add-btn {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.21);
+  border-radius: 5px;
+  border: none;
+  font-size: 18px;
+  padding: 5px 20px;
+  margin: 5px;
+  width: 200px;
+  text-align: center;
+  color: white;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background-color: rgb(10, 198, 0);
+  transform: scale(1.02);
+}
+.container-table {
+  width: 700px;
+  padding: 50px 5px;
+  background-color: rgba(255, 255, 255, 0.543);
+  border-radius: 8px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.table {
+  color: rgb(97, 96, 96);
+  background-color: rgb(216, 216, 216);
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.293);
+  border: 1px solid rgba(0, 0, 0, 0.266);
+}
+
+.table-head th {
+  font-size: 20px;
+  padding: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.266);
+}
+
+.table-body td {
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgba(0, 0, 0, 0.266);
+  padding: 5px;
+  text-align: center;
+}
+
+.put {
+  padding: 10px;
+  margin-right: 5px;
+
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.dell {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.dell:hover {
+  background-color: rgb(2, 2, 185);
+  transform: scale(1.05);
+}
+
+.put:hover {
+  transform: scale(1.05);
+  background-color: rgb(161, 1, 1);
+}
