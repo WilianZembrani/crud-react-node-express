@@ -11,12 +11,13 @@ exports.listarUsuarios = (req, res) => {
 
 exports.criarUsuario = (req, res) => {
   const dados = req.body;
+  console.log("Recebido no backend:", dados);
   usuariosService.criar(dados, (err, result) => {
     if (err) {
-      return res.status(500).send("Erro ao criar usuario");
+      console.log("Erro ao criar:", err);
+      return res.status(500).send("Erro ao criar usuário");
     }
-
-    res.json(result);
+    res.status(201).json({ id: result.insertId, ...dados });
   });
 };
 
@@ -26,7 +27,7 @@ exports.atualizarUsuario = (req, res) => {
 
   usuariosService.atualizar(id, dados, (err, result) => {
     if (err) {
-      return err.status(500).send("Erro ao atualizar usuario");
+      return res.status(500).send("Erro ao atualizar usuario");
     }
     res.json(result);
   });

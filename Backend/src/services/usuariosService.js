@@ -15,7 +15,7 @@ exports.atualizar = (id, dados, callback) => {
   connection.query(sql, [dados, id], callback);
 };
 
-exports.delete = (id, dados, callback) => {
+exports.deletar = (id, callback) => {
   const sql = "DELETE FROM usuarios WHERE id = ?";
-  connection.query(sql, id, callback);
+  connection.query(sql, [id], callback);
 };
