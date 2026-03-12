@@ -1,6 +1,6 @@
 # React + Node.js CRUD
 
-![Screenshot do Projeto](./frontend/src/assets/print.png)
+![Screenshot do Projeto](./Frontend/src/assets/print.png)
 
 ## Descrição
 
