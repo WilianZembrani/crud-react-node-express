@@ -9,22 +9,27 @@ Projeto feito para aprendizado e demonstração de boas práticas de desenvolvim
 
 ## Tecnologias
 
-- **Frontend:** React, CSS, HTML, CSS, JavaScript
+- **Frontend:** React, CSS, JavaScript
 - **Backend:** Node.js, Express, MySQL
+- **Outros:** React Router
 - **Controle de versão:** Git e GitHub
 
-## Estrutura do Projeto
+## 📁  Estrutura do Projeto
 
-- `backend/src/controllers` → lógica dos endpoints
-- `backend/src/routes` → rotas da API
-- `backend/src/services` → regras de negócio
-- `backend/src/database` → conexão com o banco
-- `frontend/src/pages` → páginas do app
+```
+/CrudTest
+ ├── frontend
+ └── backend
+```
 
-## Funcionalidades
+## 🚀 Funcionalidades
 
-- Listar usuários
-- Criar usuários
-- Atualizar usuários
-- Deletar usuários
-- Consumo da API via fetch
+- ✅ Listar usuários
+- ✅ Criar usuários
+- ✅ Atualizar usuários
+- ✅ Deletar usuários
+- ✅ Consumo da API via fetch
+
+## 📌 Autor
+
+Desenvolvido por **Wilian Zembrani** 🚀
